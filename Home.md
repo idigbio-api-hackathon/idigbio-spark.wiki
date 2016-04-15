@@ -3,7 +3,7 @@ Welcome to the idigbio-spark wiki!
 This wiki is meant to share best practices for using large biodiversity data sets.
 
 #When to use?
-When possible, try to use tools that you are comfortable with (e.g. [R](http://r-project.org), [python/pandas](https://en.wikipedia.org/wiki/Pandas_%28software%29)). Only when the datasets are no longer able to fit on a single machine, or when the calculations take too long, you might want to consider distributed processing frameworks/platforms like hadoop, apache spark.
+When possible, try to use tools that you are comfortable with (e.g. [R](http://r-project.org), [python/pandas](https://en.wikipedia.org/wiki/Pandas_%28software%29)). Only when the datasets are no longer able to fit on a single machine, or when the calculations take too long, you might want to consider distributed processing frameworks/platforms like hadoop, apache spark. *Don't use distributed computing unless you really, really need it.*
 
 #pick a distributed processing platform
 These pages focus on using [Apache Spark](http://spark.apache.org), but many other distributed processing frameworks exist.
